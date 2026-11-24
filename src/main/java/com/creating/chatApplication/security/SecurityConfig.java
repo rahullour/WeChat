@@ -85,7 +85,7 @@ public class SecurityConfig {
                         .requestMatchers(
                                 "/loginPage", "/signup-form", "/signup", "/verifyEmail", "/verifyInviteUser",
                                 "/verifyResetEmail", "/resetPassword", "/passwordResetFormSubmit",
-                                "/api/themes", "/themes", "/oauth2/**", "/login/oauth2/**", "/api/db-check", "/actuator/health"
+                                "/api/themes", "/themes", "/oauth2/**", "/login/oauth2/**", "/api/db-check", "/api/serverCheck"
                         ).permitAll()
 
                         // 🔹 Allow static resources
