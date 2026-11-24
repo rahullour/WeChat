@@ -88,4 +88,9 @@ public class ThemeController {
                 String.class
         );
     }
+
+    @GetMapping("/serverCheck")
+    public ResponseEntity serverCheck() {
+        return new ResponseEntity<>("Server is UP !", HttpStatus.OK);
+    }
 }
